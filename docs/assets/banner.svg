@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="LoL Manager 2026 Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1117"/>
+      <stop offset="55%" stop-color="#151822"/>
+      <stop offset="100%" stop-color="#1B1F2E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#dotgrid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Left Brand Logo Mark -->
+  <g transform="translate(56, 68)">
+    <rect width="72" height="72" rx="18" fill="#151822"/>
+    <rect x="1" y="1" width="70" height="70" rx="17" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1.8"/>
+    
+    <rect x="18" y="38" width="8" height="16" rx="2.5" fill="#F59E0B" fill-opacity="0.45" stroke="#F59E0B" stroke-width="1.6"/>
+    <rect x="32" y="28" width="8" height="26" rx="2.5" fill="#EF4444" fill-opacity="0.45" stroke="#EF4444" stroke-width="1.6"/>
+    <rect x="46" y="18" width="8" height="36" rx="2.5" fill="#F59E0B"/>
+    <path d="M18 32 L32 22 L46 15" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(148, 74)">
+    <text x="0" y="34" fill="#F8FAFC" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.02em">LoL Manager 2026</text>
+    <rect x="386" y="9" width="120" height="24" rx="12" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="446" y="25" fill="#EF4444" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">LCK Sim 2026</text>
+    <text x="0" y="66" fill="#A1A1AA" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="16.5" font-weight="500">구단 재정·로스터 육성·실시간 밴픽·매치 엔진을 브라우저에서 완성한 풀 시뮬레이션 e스포츠 매니저</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 188)" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="181" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="17" cy="18" r="4" fill="#F59E0B"/>
+    <text x="29" y="22.5" fill="#E4E4E7">LCK 구단·로스터 운영</text>
+    <rect x="191" y="0" width="182" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="208" cy="18" r="4" fill="#EF4444"/>
+    <text x="220" y="22.5" fill="#E4E4E7">전략 밴픽·상성 시스템</text>
+    <rect x="383" y="0" width="145" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="400" cy="18" r="4" fill="#6366F1"/>
+    <text x="412" y="22.5" fill="#E4E4E7">실시간 매치 엔진</text>
+    <rect x="538" y="0" width="162" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="555" cy="18" r="4" fill="#38BDF8"/>
+    <text x="567" y="22.5" fill="#E4E4E7">Zustand 로컬 저장</text>
+  </g>
+
+  <!-- Footer Tech Meta -->
+  <text x="56" y="268" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="11.5">React 19 · TypeScript · Tailwind CSS v4 · Zustand · Vite · Client-Only</text>
+
+  <!-- Right Stylized Preview Card -->
+  <g transform="translate(812, 46)">
+    
+    <rect width="332" height="228" rx="14" fill="#1C1E26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect width="332" height="28" rx="14" fill="#252834"/>
+    <rect y="14" width="332" height="14" fill="#252834"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FF5F56"/>
+    <circle cx="28" cy="14" r="3.5" fill="#FFBD2E"/>
+    <circle cx="40" cy="14" r="3.5" fill="#27C93F"/>
+    <rect x="104" y="8" width="124" height="12" rx="6" fill="#14161D"/>
+    <text x="166" y="17" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="middle">/lol-manager/season</text>
+    <rect x="12" y="38" width="308" height="114" rx="8" fill="#11131B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <path d="M24 134 L62 112 L98 122 L138 86 L176 96 L216 62 L256 76 L306 50" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M24 134 L62 112 L98 122 L138 86 L176 96 L216 62 L256 76 L306 50 L306 144 L24 144 Z" fill="#F59E0B" fill-opacity="0.14"/>
+    <circle cx="138" cy="86" r="4.5" fill="#EF4444"/>
+    <circle cx="216" cy="62" r="4.5" fill="#6366F1"/>
+    <circle cx="306" cy="50" r="5" fill="#F59E0B"/>
+    <rect x="12" y="160" width="98" height="56" rx="8" fill="#1E212E" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <rect x="22" y="172" width="44" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="22" y="186" width="68" height="14" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+    <rect x="117" y="160" width="98" height="56" rx="8" fill="#1E212E" stroke="#EF4444" stroke-opacity="0.45"/>
+    <rect x="127" y="172" width="48" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="127" y="186" width="64" height="14" rx="4" fill="#EF4444" fill-opacity="0.85"/>
+    <rect x="222" y="160" width="98" height="56" rx="8" fill="#1E212E" stroke="#6366F1" stroke-opacity="0.45"/>
+    <rect x="232" y="172" width="42" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="232" y="186" width="72" height="14" rx="4" fill="#6366F1" fill-opacity="0.85"/>
+  </g>
+</svg>

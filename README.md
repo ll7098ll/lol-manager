@@ -1,23 +1,62 @@
 <div align="center">
 
-# 👑 LoL Manager 2026
+![LoL Manager 2026 Banner](./docs/assets/banner.svg)
 
-### LCK 구단주가 되어 정상을 정복하라
+# LoL Manager 2026
 
-**풀 시뮬레이션 e스포츠 매니저 게임 · React + TypeScript + Zustand**
+**LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임**  
+*Full-Simulation LCK Esports Club Management, Draft & Match Engine Web Game*
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Zustand](https://img.shields.io/badge/Zustand-5-orange)](https://zustand.docs.pmnd.rs/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![Engine](https://img.shields.io/badge/Engine-BanPick_&_Match_Sim-B45309?style=flat-square) ![State](https://img.shields.io/badge/State-Zustand_Local-7C2D12?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/lol-manager/)
 
-[🎮 플레이하기](#-빠른-시작) · [📖 게임 가이드](#-게임-가이드) · [🏗️ 아키텍처](#%EF%B8%8F-아키텍처) · [🤝 기여하기](#-기여하기)
+[🌐 라이브 데모](https://ll7098ll.github.io/lol-manager/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
 
 ---
 
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="LCK 구단 경영 & 로스터 계약·육성" />
+      <strong>LCK 구단 경영 & 로스터 계약·육성</strong><br/><br/>
+      선수 능력치·컨디션·연봉·이적 시장을 관리하며 시즌 목표와 구단 재정을 전략적으로 운영합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="심층 밴픽 전략 & 챔피언 상성 시뮬레이터" />
+      <strong>심층 밴픽 전략 & 챔피언 상성 시뮬레이터</strong><br/><br/>
+      라인별 상성, 조합 시너지, 선수 숙련도를 반영하는 5:5 밴픽 페이즈로 경기 전 판세를 설계합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="타임라인 기반 실시간 매치 시뮬레이션 엔진" />
+      <strong>타임라인 기반 실시간 매치 시뮬레이션 엔진</strong><br/><br/>
+      라인전, 오브젝트 교전, 한타 승률과 KDA·골드 격차 그래프를 실시간으로 중계하며 전술 오더를 내립니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="100% 브라우저 로컬 실행 & 시즌 영속화" />
+      <strong>100% 브라우저 로컬 실행 & 시즌 영속화</strong><br/><br/>
+      서버 없이 GitHub Pages에서 즉시 플레이하며 다시즌 기록·플레이오프·우승 트로피를 로컬에 자동 저장합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![LoL Manager 2026 Architecture & Workflow](./docs/assets/architecture.svg)
+
 </div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 📋 목차
 
@@ -506,4 +545,3 @@ chore: 빌드 설정, 패키지 등 기타 변경
 ⭐ 이 프로젝트가 마음에 드셨다면 Star를 눌러주세요!
 
 </div>
-
