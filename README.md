@@ -7,9 +7,9 @@
 **LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임**  
 *Full-Simulation LCK Esports Club Management, Draft & Match Engine Web Game*
 
-![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![Engine](https://img.shields.io/badge/Engine-BanPick_&_Match_Sim-B45309?style=flat-square) ![State](https://img.shields.io/badge/State-Zustand_Local-7C2D12?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/lol-manager/)
+![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![Engine](https://img.shields.io/badge/Engine-BanPick_%26_Match_Sim-B45309?style=flat-square) ![State](https://img.shields.io/badge/State-Zustand_Local-7C2D12?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/lol-manager/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/lol-manager/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/lol-manager/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-빠른-시작) · [📁 프로젝트 구조](#-프로젝트-구조)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -56,12 +56,10 @@
 
 ---
 
-## 📖 상세 안내 및 가이드
-
 ## 📋 목차
 
 - [🎯 프로젝트 소개](#-프로젝트-소개)
-- [✨ 주요 기능](#-주요-기능)
+- [✨ 주요 기능](#-세부-게임-기능)
 - [🖼️ 스크린샷](#%EF%B8%8F-스크린샷)
 - [🚀 빠른 시작](#-빠른-시작)
 - [📖 게임 가이드](#-게임-가이드)
@@ -98,7 +96,7 @@
 
 ---
 
-## ✨ 주요 기능
+## 🎮 세부 게임 기능
 
 ### 🏢 구단 경영 (Office)
 - **로스터 관리**: 5포지션(TOP/JG/MID/ADC/SUP) 선발 라인업 구성 및 교체
@@ -242,7 +240,7 @@ cp .env.example .env
 
 ---
 
-## 🏗️ 아키텍처
+## 🧩 시스템 설계 상세
 
 ### 상태 관리 아키텍처
 
