@@ -7,7 +7,7 @@
 **LCK 구단 운영 · 드래프트 · 밴픽 · 매치 엔진 기반 e스포츠 매니저 시뮬레이션 웹 게임**  
 *Full-Simulation LCK Esports Club Management, Draft & Match Engine Web Game*
 
-![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![Engine](https://img.shields.io/badge/Engine-BanPick_%26_Match_Sim-B45309?style=flat-square) ![State](https://img.shields.io/badge/State-Zustand_Local-7C2D12?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/lol-manager/)
+![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![Engine](https://img.shields.io/badge/Engine-BanPick_%26_Match_Sim-B45309?style=flat-square) ![State](https://img.shields.io/badge/State-Zustand_Local-7C2D12?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Deploy](https://github.com/ll7098ll/lol-manager/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/ll7098ll/lol-manager/actions/workflows/deploy-pages.yml) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/lol-manager/)
 
 [🌐 라이브 데모](https://ll7098ll.github.io/lol-manager/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-빠른-시작) · [📁 프로젝트 구조](#-프로젝트-구조)
 
@@ -20,12 +20,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="LCK 구단 경영 & 로스터 계약·육성" />
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="LCK 구단 경영 &amp; 로스터 계약·육성" />
       <strong>LCK 구단 경영 & 로스터 계약·육성</strong><br/><br/>
       선수 능력치·컨디션·연봉·이적 시장을 관리하며 시즌 목표와 구단 재정을 전략적으로 운영합니다.
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="심층 밴픽 전략 & 챔피언 상성 시뮬레이터" />
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="심층 밴픽 전략 &amp; 챔피언 상성 시뮬레이터" />
       <strong>심층 밴픽 전략 & 챔피언 상성 시뮬레이터</strong><br/><br/>
       라인별 상성, 조합 시너지, 선수 숙련도를 반영하는 5:5 밴픽 페이즈로 경기 전 판세를 설계합니다.
     </td>
@@ -37,7 +37,7 @@
       라인전, 오브젝트 교전, 한타 승률과 KDA·골드 격차 그래프를 실시간으로 중계하며 전술 오더를 내립니다.
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="100% 브라우저 로컬 실행 & 시즌 영속화" />
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="100% 브라우저 로컬 실행 &amp; 시즌 영속화" />
       <strong>100% 브라우저 로컬 실행 & 시즌 영속화</strong><br/><br/>
       서버 없이 GitHub Pages에서 즉시 플레이하며 다시즌 기록·플레이오프·우승 트로피를 로컬에 자동 저장합니다.
     </td>
@@ -60,13 +60,12 @@
 
 - [🎯 프로젝트 소개](#-프로젝트-소개)
 - [✨ 주요 기능](#-세부-게임-기능)
-- [🖼️ 스크린샷](#%EF%B8%8F-스크린샷)
 - [🚀 빠른 시작](#-빠른-시작)
 - [📖 게임 가이드](#-게임-가이드)
-- [🏗️ 아키텍처](#%EF%B8%8F-아키텍처)
+- [🧩 시스템 설계 상세](#-시스템-설계-상세)
 - [🔧 기술 스택](#-기술-스택)
 - [📁 프로젝트 구조](#-프로젝트-구조)
-- [⚙️ 게임 시스템 상세](#%EF%B8%8F-게임-시스템-상세)
+- [⚙️ 게임 시스템 상세](#-게임-시스템-상세)
 - [📱 모바일 지원](#-모바일-지원)
 - [🤝 기여하기](#-기여하기)
 - [📄 라이선스](#-라이선스)
@@ -168,7 +167,7 @@
 
 ```bash
 # 1. 레포지토리 클론
-git clone https://github.com/YOUR_USERNAME/lol-manager.git
+git clone https://github.com/ll7098ll/lol-manager.git
 cd lol-manager
 
 # 2. 의존성 설치
